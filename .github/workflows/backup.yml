@@ -70,7 +70,7 @@ jobs:
           rm -f "$RUNNER_TEMP/backup.json.gz"
           ls -l inventra-backup-*.enc
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: env.HAS_SECRETS == 'true'
         with:
           name: inventra-backup
